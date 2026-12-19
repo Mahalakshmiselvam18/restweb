@@ -1,0 +1,48 @@
+.food {
+    display: inline-flex;
+    width: min(250px, calc(100% - 24px));
+    min-height: 280px;
+    flex-direction: column;
+    margin: 10px;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+    text-align: left;
+    vertical-align: top;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.food:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(64, 39, 27, 0.16);
+}
+
+.food img {
+    width: 100%;
+    height: 160px;
+    border-radius: 9px;
+    background: var(--cream);
+    object-fit: cover;
+}
+
+.food h4 {
+    margin: 12px 0 2px;
+    color: var(--brown);
+    font-size: 1.05rem;
+}
+
+.food p {
+    margin: auto 0 0;
+    color: var(--orange-dark);
+    font-weight: 700;
+}
+
+main > h3 {
+    margin: 36px 0 8px;
+    color: var(--brown);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.55rem;
+}

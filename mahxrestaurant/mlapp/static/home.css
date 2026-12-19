@@ -1,0 +1,85 @@
+.banner {
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+    border-radius: 18px;
+    background-image: linear-gradient(90deg, rgba(33, 20, 15, 0.76), rgba(33, 20, 15, 0.35)), url("Brunch 😜😜.jpg");
+    background-size: cover;
+    background-position: center;
+    box-shadow: var(--shadow);
+    color: #fff;
+}
+
+.banner h2 {
+    max-width: 720px;
+    margin: 0 0 12px;
+    color: #fff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    line-height: 1.15;
+}
+
+.banner p {
+    max-width: 560px;
+    margin: 0 0 24px;
+    font-size: 1.1rem;
+}
+
+.banner .button {
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--orange);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.banner .button:hover {
+    transform: translateY(-2px);
+    background: var(--orange-dark);
+}
+
+.services {
+    margin-top: 36px;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+}
+
+.services h2 {
+    margin: 0 0 6px;
+    color: var(--brown);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.services p {
+    margin: 0 0 18px;
+    color: var(--muted);
+}
+
+.service-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.service-list span {
+    padding: 7px 15px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--brown);
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .banner {
+        min-height: 340px;
+    }
+}
